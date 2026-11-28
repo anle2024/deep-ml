@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:03:41.779Z",
+  "generated_at": "2026-11-28T00:22:07.796Z",
   "items": {
     "problem:899": {
       "kind": "problem",
@@ -24,6 +24,19 @@
       "path": "problems/1237-batch-a-tensordataset-with-dataloader",
       "first_solved_at": "2026-11-28T00:03:32.835Z",
       "last_pushed_at": "2026-11-28T00:03:41.190Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:886": {
+      "kind": "problem",
+      "id": "886",
+      "title": "Run One Training Step: Forward, Loss, Backward, Optimizer",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/886",
+      "path": "problems/0886-run-one-training-step-forward-loss-backward-optimizer",
+      "first_solved_at": "2026-11-28T00:22:07.151Z",
+      "last_pushed_at": "2026-11-28T00:22:07.151Z",
       "language": "python",
       "lines": 16
     }
